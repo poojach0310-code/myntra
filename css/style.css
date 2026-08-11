@@ -1,0 +1,1196 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    color: inherit;
+    box-sizing: border-box;   
+}
+
+body{
+    font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+     -webkit-font-smoothing: antialiased;  
+}
+.maincontainer{
+    width: 100%;   
+}
+
+.bell{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color:#1D85FC;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top:70%;
+    left:95%;
+    z-index: 999;
+}
+/* ````````````````````header css``````````` */
+header{
+    margin: auto;
+    position: sticky;
+    top:0;
+    z-index: 999;
+}
+.main{
+    width: 100%;
+    height: 90px;
+    box-shadow: 0 4px 12px 0 rgba(0, 0, 0, .05);
+   padding: 20PX 40PX;
+    display: flex;
+    background-color: #eaeaec;
+}
+
+.logo a{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 6px;
+    background-image: url("../images/MyntraWebSprite_27_01_2021.png");
+    background-position: -462px 0;
+    background-size: 1404px 105px; 
+}
+.nevbar{
+    margin-left: 15px;
+}
+.nevbar ul{
+    display: flex;
+}
+.nevbar ul li{
+    margin: 10px 10px 10px 20px;
+}
+.newbox{
+    font-size: 10px;
+    color: #ff3f6c;
+    font-weight: 700;
+     margin: 0 0 34px -15px;
+    padding-top: 5px;
+    display: inline;
+}
+.forinput{
+    width: 500px;
+    height: 40px;
+    margin-left: 50px;
+    display: flex;
+    background: #f5f5f6;
+}
+.foricon{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foricon i{
+    color: gray;
+    font-size: 20px;
+    cursor:pointer;
+}
+.forinput input{
+    width: 460px;
+    height: 40px;
+    font-size: 20px;
+    padding-left: 10px;
+    border: none;
+    outline: none;
+     background: #f5f5f6;
+}
+.formainicons{
+    width: 200px;
+    height: 50px;
+    margin-left: 50px;
+    display: flex;
+    justify-content:space-around;
+    
+}
+.firsticon{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 700;
+        color: #000;
+}
+
+/* ````````````````````header css``````````` */
+/* ````````````````````main website css``````````` */
+
+.firstrowimage{
+    width: 100%;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.secondrowimage{
+    width: 100%;
+    height: 421px;
+    display: flex;
+    background-color: yellow;
+    justify-content: center;
+}
+.secondrowimageparts{
+    width: 50%;
+    height: 421px;
+}
+.thirdrowimage{
+    width: 100%;
+    height: 73px;
+    display: flex;
+    justify-content: center;
+}
+.thirdrowimageparts{
+    width: 32%;
+    height:74px ;
+}
+.fourthrowimage{
+    width: 100%;
+    height: 118px;
+    display: flex;
+    justify-content: center;
+
+
+}
+.fourthrowimageparts{
+    width: 95%;
+    height: 118px;
+    
+}
+.fifthrowimage{
+    width: 100%;
+    height: 298px;
+    display: flex;
+    justify-content: center;
+}
+.fifthrowimageparts{
+    width: 240px;
+    height: 298px;
+}
+.sixthrowimage{
+    width: 100%;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.slick-dots{
+    list-style: none;
+    text-align: center;
+}
+
+.slick-dots li {
+    height: 20px;
+    width: 20px;
+    cursor: pointer;
+    display: inline-block;
+   
+}
+.slick-dots li button {
+     height: 10px;
+    width: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+    display: inline-block;
+    border-radius: 50%; 
+    outline: none;
+    background-color:#7e818c;
+    border: none;
+}
+.seventhrowimage{
+    width: 100%;
+    height: 118px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.seventhrowparts{
+    width: 95%;
+    height: 118px;
+}
+.eighthrowimage{
+    width: 100%;
+    height: 387px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.eighthrowimageparts{
+    width: 288px;
+    height: 372px;
+}
+.ninthrowimage{
+    width: 100%;
+    height: 118px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ninthrowimageparts{
+    width: 95%;
+    height: 118px;
+}
+.tenthrowimage{
+    width: 100%;
+    height: 1545px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding-right: 58px;
+}
+.tenthrowitems{
+    width: 236px;
+    height: 309px;
+    background-color: aqua;
+}
+.eleventhrowimage{
+    width: 100%;
+    height: 257px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 20px;
+}
+.eleventhrowitems{
+    width: 236px;
+    height: 257px;
+}
+.twelthrowimage{
+    width: 100%;
+    height: 259px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.twelthrowparts{
+    width: 95%;
+    height: 259px;
+}
+/* ````````````````````main website css``````````` */
+
+/* ````````````````````footer css``````````` */
+.footer{
+    width: 100%;
+    height: 495px;
+    background: #FAFBFC;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.upperpart{
+    width: 1080px;
+    height: 485px;
+    display: flex;
+    padding-top: 12px;
+   
+}
+.footerfirstcoloum{
+    width: 186px;
+    height: 485px;
+    
+    
+}
+.desktopttitle {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    font-weight: 700;
+    font-size: 12px;
+    
+}
+.desktoptitleparts li{
+    list-style: none;
+    margin-top: 8px;
+    color: #696b79;
+    font-size: 15px;
+    display: block;
+}
+.footersecondcoloum{
+    width: 196px;
+    height: 485px;
+
+}
+.footerthirdcoloum{
+    width: 380px;
+    height: 176px;  
+}
+.desktopiconscoloum{
+    width:380px ;
+    height: 42px;
+    display: flex;
+    margin-bottom: 29PX;
+    
+}
+.onlineicons{
+    width: 380;
+    height: 20px;
+    display: flex;
+}
+.onlineiconscoloum{
+    width: 37px;
+    height: 20px;
+}
+.footerfourthcoloum{
+    width: 267px;
+    height: 151px;
+    margin-top: 15px;
+
+}
+.fourthcoloumparts{
+    width: 267px;
+    height: 41px;
+    display: flex;
+    margin-bottom: 20PX;
+}
+.textcoloum{
+    width: 240px;
+    height: 41px;
+}
+/* ````````````````````footer css``````````` */
+
+/* ````````````````````t-shirt css``````````` */
+.row-base{
+    width: 100%;
+    height: 40px;
+    font-size: 14px;
+    padding-left: 20px;
+    padding-top: 20px;
+    text-transform: capitalize;
+    color: #282c3f;
+    word-spacing: .2em;
+
+}
+.mentext{
+    font-size: 14px;
+    font-weight: 700;
+
+}
+.row-basesecond{
+    width: 100%;
+    height: 36px;
+    display: flex;
+    align-items: center;
+}
+.title-title{
+    font-weight: 700;
+    color: #282c3f;
+    max-width: 400px;
+    text-transform: capitalize;
+    font-size: 16px;
+    padding-left: 20px;
+}
+.title-count{
+    font-size: 16px;
+    color: #878b94;
+    
+}
+.row-basethird{
+    width: 100%;
+    height: 60px;
+    display: flex;
+
+}
+.filters{
+    width: 252px;
+    height: 60px;
+    font-weight: 700;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+.filterssecondpart{
+    width: 1276px;
+    height: 60px;
+    display: flex;
+}
+.filterssecondone{
+    width: 975px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    font-weight: 400;
+    font-size: 14px;
+    padding-left: 63px;
+    cursor: pointer;
+}
+.filterssecondone i{
+    padding-top: 6px; 
+    margin-left: 2px;
+     opacity: .4;
+     margin-right: 25px;
+     
+}
+.filterslastone{
+    width: 300px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+
+}
+.sortby-box{
+    width: 255px;
+    height: 38px;
+    border: 1px solid #d4d5d9;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    
+
+}
+.sortby-box span{
+        font-weight: 700;
+    color: #282c3f;
+    margin-left: 5px;
+
+}
+.sortby-box i{
+opacity: .4;
+   margin-left: 57px;
+   font-size: 20px;
+
+}
+.tshirtlowerpart{
+    width: 100%;
+    height: 4069px;
+    border-top: 1px solid #e9e9ed;
+    display: flex;
+}
+.tshirtleftfirstpart{
+    width: 252px;
+    height: 428px;
+}
+.tshirtleftsecondpart{
+    width: 252px;
+    position: sticky;
+    left: 0;
+    top: 0;
+    
+}
+.tshirtlowerleftpart{
+    width: 252px;
+    border-right: 1px solid #e9e9ed;    
+}
+
+.categarious{
+    width: 252px;
+    height: 116px;
+    border-bottom: 1px solid #e9e9ed;
+    padding-top: 15px;
+    display: inline-block;
+}
+.categarious span{
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-left: 15px;
+    margin-bottom: 8px;
+    clear: both;
+    color:#282c3f;
+    display:inline-block;
+}
+.categariesparts{
+    width: 214px;
+    height: 18px;
+    font-size: 14px;
+    color: #282c3f;
+    margin-left: 15px;
+    margin-top: 8px;
+    display: inline-block;
+}
+.categariesparts input{
+    border: 1px solid #c3c2c9;
+    width: 16px;
+    height: 16px;
+    margin-right: 10px;
+    background: #fff;
+    border-radius: 2px;
+    display: inline-block;
+}
+.categariesparts span{
+    color: #94969f;
+    font-size: 11px;
+    margin-left: 4px;
+    display: inline-block;
+}
+.brands{
+    width:252px ;
+    height: 298px;
+    border-bottom: 1px solid #e9e9ed;
+}
+.brandsheading{
+    width: 226px;
+    height: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 700;
+    clear: both;
+    color: #282c3f;
+    margin: 15px 0 3px 15px;
+     
+}
+.brandicon{
+    width: 30px;
+    height: 30px;
+    background-color: #f5f5f6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     
+}
+.brandicon i{
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+    opacity: 0.7;
+    display: inline-block;
+
+}
+
+.brandlastpart{
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 15px;
+    color: #ff3f6c;
+    margin-left: 27px;
+    display: inline-block;
+    
+}
+.pricepart{
+    width: 252px;
+    height: 108px;
+    border:1px solid #e9e9ed;
+    padding-top: 15px;
+}
+.priceteg{
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-left: 15px;
+    margin-bottom: 8px;
+    clear: both;
+    color:#282c3f;
+    display: inline-block ;
+}
+.range{
+    width: 200px;
+    margin:5px 0 10px 10px;
+}
+.slider-dotContainer {
+    margin-left: 30px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.colourboxpart{
+    width: 252px;
+    height: 272px;
+    border-bottom: 1px solid #e9e9ed;
+
+}
+.colourcircle{
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.colourcircle{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    margin-right: 8px;
+
+}
+.tshirtleftlastpart{
+    width: 252px;
+    height: 218px;
+    padding-top: 15px;
+}
+.tshirtleftlastpart span{
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-left: 15px;
+    margin-bottom: 8px;
+    clear: both;
+    color: #282c3f;
+    display: inline-block;
+}
+.discountrateparts{
+    width: 214px;
+    height: 18px;
+    font-size: 14px;
+    color: #282c3f;
+    margin-left: 15px;
+    display: inline-block;
+}
+
+.discountrateparts input{
+    border: 1px solid #c3c2c9;
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+    background: #fff;
+    display:inline-block;
+    
+   
+}
+.tshirtlowerrightpart{
+    width: 1260px;
+    height: 4113px;
+    padding-top: 20px;
+}
+.tshirtmencontainer{
+    width: 1233px;
+    height: 3873px;
+    margin-left: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.tshirtmenbox{
+    width: 210px;
+    height: 360px;
+    position: relative;
+    overflow: hidden;
+   
+    
+}
+.tshirtimg{
+    width: 210px;
+    height: 280px;
+
+}
+.tshirtimgdetails{
+    width: 210px;
+    height: 67px;
+    margin-top: 12px;
+}
+.product-brand {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #282c3f;
+    margin-bottom: 8px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-left: 7PX;
+}
+.product-product {
+    color: #535766;
+    font-size: 14px;
+    line-height: 1;
+    margin-bottom: 6PX;
+    margin-left: 7px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 400;
+    display: block;
+}
+.product-discountedprice{
+    font-size: 14px;
+    font-weight: 700;
+    color: #282c3f;
+    margin-left: 7px;
+}
+.product-strike{
+    text-decoration: line-through;
+    color: #7e818c;
+    font-weight: 400;
+    margin-left: 5px;
+    font-size: 12px;
+}
+.product-discountpercentage{
+    color: #ff905a;
+    font-weight: 400;
+    font-size: 12px;
+    margin-left: 5px;
+}
+.wishlistbox{
+    width: 210px;
+    height: 67px;
+    background: #fff;
+    padding-top: 2px;
+    position: absolute;
+    transition: .3s;
+    top: 360px;
+    left: 0;
+    
+    
+}
+.wishlistboxdiv{
+    width: 210px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 7px;
+}
+.box-box{
+    width: 175px;
+    height: 35px;
+    border: 1px solid #7e818c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.tshirtmenbox:hover .wishlistbox{
+    top: 267px;
+    left: 0;
+}
+.tshirtrightlowerpart{
+    width: 1233px;
+    height: 126px;
+    border-top: 1px solid #e9e9ed;
+    display: block;
+}
+.pagination-container{
+    list-style: none;
+    text-align: center;
+    padding-top: 24px;
+    padding-bottom: 60px;
+     color: #535766;;
+    margin-top: 10PX;
+    padding-top: 37PX;
+   
+}
+.pagination-disabled{
+    pointer-events: none;
+    opacity: .6;
+}
+.pagination-container li {
+    display: inline-block;
+    margin-right: 9px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 6px 8px;
+    border-radius: 2px;
+    
+}
+.pagination-container .pagination-disabledprevious{
+     height: 42px;
+    border-radius: 4px;
+    border: 1px solid #d4d5d9;
+    text-align: center;
+    margin-right: 64px;
+    padding: 10px 22px;
+    color: #535766;
+    font-size: 15PX;
+}
+.pagination-container .pagination-paginationMeta {
+    color: #535766;
+    font-size: 14px;
+    margin-top: 6px;
+    margin-right: 10px;
+    cursor: default;
+    font-weight: 400;
+}
+.pagination-container .pagination-next {
+    height: 42px;
+    border-radius: 4px;
+    border: 1px solid #d4d5d9;
+    text-align: center;
+    margin-left: 64px;
+    padding: 10px 22px;
+    font-size: 13PX;
+}
+/* ````````````````````t-shirt css``````````` */
+
+/* ````````````````````t-shirt details css``````````` */
+
+.tshirtdetailheading{
+    width: 100%;
+    height: 67px;
+    margin-top: 20px;
+    display: block;
+    font-size: 14px;
+    padding: 20px 0 0 30px;
+
+}
+.pumatshirtheading{
+    color: #282c3f;
+    text-transform: capitalize;
+    display: inline-block;
+    text-decoration: none;
+    padding-bottom: 1px;
+    border-bottom: 1px solid transparent;
+    font-weight: 700;
+}
+.tshirtdetailpart{
+    width: 100%;
+    height: 1788px;
+    display: flex;
+}
+.leftdetail{
+    width: 890px;
+    height: 1788px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    
+}
+.tshirtdetailimg{
+    width: 418px;
+    height: 560px;
+    position: relative;
+    overflow: hidden;
+    cursor:-webkit-zoom-in;
+}
+.imgdiv{
+    width: 418px;
+    height: 560px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: scale(1);
+    transition: transform .3s ease; 
+}
+
+.tshirtdetailimg:hover .imgdiv{
+    transform: scale(1.09);
+   
+}
+.rightdetail{
+    width: 585px;
+    height: 1788px;
+    padding-left: 16px;
+}
+.pdp{
+    color: #282c3f;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+}
+.pdp-name{
+    color: #535665;
+    padding: 5px 20px 14px 0;
+    font-size: 20px;
+    opacity: .8;
+    font-weight: 400;
+}
+.indexoverallrating-container{
+    width: 585px;
+    height: 41px;
+    border-bottom: 1px solid #d4d5d9;
+
+}
+.indexoverall-rating{
+    width: 183px;
+    height: 29px;
+    border: 1px solid #eaeaec;
+    border-radius: 2px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    padding-bottom: 5px;
+    padding-bottom: 2px;
+    padding-left: 10px;
+    align-items: center;
+   
+}
+.fa-star{
+    color: #03a685;
+}
+.index-separator {
+    margin-left: 4px;
+    margin-bottom:5px ;
+    color: #d4d5d9;
+    padding-bottom: 1px;
+   
+}
+.ratingcount{
+    margin-left: 6px;
+    font-weight: 400;
+    color: #535766;
+    width: fit-content;
+       
+}
+.rupees{
+    color: #282c3f;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    margin-right:15PX;
+    padding-top:10px;
+    display: inline-block;
+}
+.MRPrupees{
+    opacity: .8;
+    font-size: 20px;
+    line-height: 1.2;
+}
+.amount{
+    text-decoration: line-through;
+    margin-right:15PX;
+}
+.discountamount{
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    color: #ff905a;
+}
+.inclusivetaxes{
+    color: #03a685;
+    font-weight: 700;
+    font-size: 14px;
+    display: block;
+    margin: 10px 10px 0 0;
+}
+.morecolors{
+    font-weight: 700;
+    color: #282c3f;
+    margin-top: 18PX;
+    display: block;
+    
+}
+.colorcontainer{
+    width: 585px;
+    height: 100px;
+    margin-top: 15px;
+}
+.selectsize{
+    display: inline-block;
+    font-size: 16px;
+    margin: 0;
+    font-weight: 700;
+    margin-right: 43px;
+}
+.sizechartbutton{
+    outline: 0;
+    background-color: transparent;
+    border: 0;
+    letter-spacing: .5px;
+    text-align: right;
+    padding: 0 0 5px;
+    color: #ff3e6c;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.sizebutton-sizebutton{
+    width: 504px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+.button-unfield-sizes{
+    background-color: #fff;
+    border: 1px solid #bfc0c6;
+    border-radius: 50px;
+    padding: 0;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    cursor: pointer;
+    color: #282c3f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.button-field-sizes{
+    background-color: #fff;
+    border: 1px solid #bfc0c6;
+    border-radius: 50px;
+    padding: 0;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    cursor: pointer;
+    color: #bfc0c6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+}
+.size-button-strike-show{
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    color: #bfc0c6;
+    background-color: #d5d6d9;
+    transform: rotate(-45deg);
+}
+.detailbegandwishlistcontainer{
+    width: 491px;
+    height: 53px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+.add-beg-container{
+    width: 285px;
+    height: 53px;
+    font-weight: 700;
+    cursor: pointer;
+    background-color: #ff3e6c;
+    border: 1px solid #ff3e6c;
+    color: #fff;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.add-beg-container i{
+    margin-right: 10px;
+}
+.wishlist-pdp-container{
+    width: 191px;
+    height: 53px;
+}
+.wishlist-pdp-container{
+    border: 1px solid #d4d5d9;
+    background-color: #fff;
+    letter-spacing: .4px;
+    color: #282c3f;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.wishlist-pdp-container i{
+    margin-right: 10px;
+}
+.deliveryoptions{
+    width: 585px;
+    height: 50px;
+    border-top: 1px solid #bfc0c6;
+    margin-top:20px;
+    color: #282c3f;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding-top:25px ;
+}
+.deliveryoptions i{
+    margin-left: 10px;
+}
+.pincodebox{
+    width: 250px;
+    height: 42px;
+    border-radius: 5px;
+    border: 1px solid #d4d5d9;
+    padding-left: 10px;
+    margin-top: 20px;
+}
+.pincode-code{
+    width: 180px;
+    height: 100%;
+    font-size: 16px;
+    border: none;
+    outline: none;
+}
+.pincodebox span{
+    font-size: 14px;
+    font-weight: 700;
+    color: #ff3e6c;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+.pincode-enterPincode {
+    font-size: 13px;
+    color: #282c3f;
+    margin: 8px 0 0;
+}
+.meta-container{
+    width: 585px;
+    height:147px;
+    padding-top: 25px;
+}
+.meta-container p{
+    color: #282c3f;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.best-offers{
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #282c3f;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    display: block;
+}
+.best-offers-details{
+    width: 585px;
+    height: 512px;
+}
+.best-price{
+    width: 585px;
+    height: 20px;
+    color: #282c3f;
+    display: inline-block;
+    font-weight: 700;
+}
+.best-price span{
+    color: #ff905a;
+    font-weight: 700;
+}
+.best-offers-details ul li{
+    list-style:outside;
+    font-size: 16px;
+    color: #282c3f;
+    margin-top: 10px;
+    margin-left: 17px;
+}
+.mayntrasave{
+        font-weight: 700;
+}
+.view-eligible{
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #ff3f6c;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.maximum-cashbak ul li{
+     list-style:outside;
+    font-size: 14px;
+    color: #282c3f;
+    margin-top: 10px;
+    margin-left: 17px;
+}
+.product-details{
+    width: 585px;
+}
+.size-fit{
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #282c3f;
+    margin-top: 12px;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    display: block;
+}
+/* ````````````````````t-shirt details css``````````` */
